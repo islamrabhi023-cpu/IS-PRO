@@ -1,0 +1,37 @@
+name: is pro Daily Auto Update
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-predictions:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run is pro AI Team
+        env:
+          FOOTBALL_API_KEY: ${{ secrets.FOOTBALL_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python analyzer.py
+
+      - name: Save daily updates
+        run: |
+          git config --local user.email "bot@github.com"
+          git config --local user.name "is pro Bot"
+          git add data.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "تحديث يومي: is pro" && git push)
