@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#0f172a">
+    <title>is pro</title>
+    <link rel="manifest" href="manifest.json">
+    <style>
+        :root {
+            --bg: #f4f6f9;
+            --card: #ffffff;
+            --text: #1e293b;
+            --muted: #64748b;
+            --border: #e2e8f0;
+            --primary: #0f172a;
+            --accent: #2563eb;
+            --green-bg: #dcfce7;
+            --green-text: #166534;
+            --gold-border: #eab308;
+        }
+        * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 12px;
+            line-height: 1.55;
+        }
+        .container { max-width: 720px; margin: 0 auto; }
+
+        .top-bar {
+            background: var(--primary);
+            color: #ffffff;
+            border-radius: 12px;
+            padding: 16px 18px;
+            margin-bottom: 14px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .brand { display: flex; align-items: center; gap: 10px; }
+        .brand-logo {
+            background: #2563eb;
+            color: #fff;
+            font-weight: 900;
+            padding: 4px 10px;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            letter-spacing: 0.5px;
+        }
+        .top-bar h1 { margin: 0; font-size: 1.2rem; }
+        .update-time { font-size: 0.78rem; color: #94a3b8; margin-top: 2px; }
+        .accuracy-pill {
+            background: rgba(255,255,255,0.12);
+            color: #86efac;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.82rem;
+            font-weight: 700;
+        }
+
+        .tabs {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 14px;
+        }
+        .tab-btn {
+            flex: 1;
+            padding: 11px 8px;
+            border: 1px solid var(--border);
+            background: var(--card);
+            color: var(--text);
+            border-radius: 10px;
+            font-size: 0.95rem;
+            font-weight: 700;
+            cursor: pointer;
+        }
+        .tab-btn.active {
+            background: var(--accent);
+            color: #ffffff;
+            border-color: var(--accent);
+        }
+
+        .filters {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 14px;
+            flex-wrap: wrap;
+        }
+        .filters input, .filters select {
+            padding: 10px 12px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            background: var(--card);
+            font-size: 0.92rem;
+            color: var(--text);
+            flex: 1;
+            min-width: 140px;
+        }
+
+        .coupon-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-right: 5px solid var(--accent);
+            border-radius: 12px;
+            padding: 16px;
+            margin-bottom: 14px;
+        }
+        .coupon-card.gold { border-right-color: var(--gold-border); }
+        .coupon-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 6px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 10px;
+        }
+        .coupon-title { font-size: 1.05rem; font-weight: 800; }
+        .coupon-rate {
+            background: var(--green-bg);
+            color: var(--green-text);
+            padding: 3px 10px;
+            border-radius: 6px;
+            font-size: 0.82rem;
+            font-weight: 700;
+        }
+        .selection-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 8px 0;
+            border-bottom: 1px dashed var(--border);
+            gap: 8px;
+        }
+        .selection-item:last-of-type { border-bottom: none; }
+        .sel-match { font-weight: 700; font-size: 0.92rem; }
+        .sel-meta { font-size: 0.78rem; color: var(--muted); }
+        .sel-market {
+            background: #eff6ff;
+            color: #1d4ed8;
+            padding: 4px 9px;
+            border-radius: 6px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+        .coupon-footer {
+            margin-top: 10px;
+            padding-top: 10px;
+            border-top: 1px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            font-size: 0.82rem;
+            color: var(--muted);
+        }
+        .copy-btn {
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            padding: 8px 14px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .match-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 15px;
+            margin-bottom: 12px;
+        }
+        .match-top {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.8rem;
+            color: var(--muted);
+            margin-bottom: 6px;
+        }
+        .match-name {
+            font-size: 1.1rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+        .bets-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 10px;
+        }
+        .badge {
+            padding: 5px 10px;
+            border-radius: 6px;
+            font-size: 0.84rem;
+            font-weight: 700;
+        }
+        .badge-primary { background: var(--primary); color: #fff; }
+        .badge-safe { background: #e0f2fe; color: #0369a1; }
+        .badge-prob { background: var(--green-bg); color: var(--green-text); }
+
+        details {
+            border-top: 1px solid var(--border);
+            padding-top: 8px;
+            margin-top: 8px;
+        }
+        summary {
+            cursor: pointer;
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--accent);
+            user-select: none;
+        }
+        .debate-grid { margin-top: 8px; display: grid; gap: 6px; }
+        .debate-item {
+            background: #f8fafc;
+            border: 1px solid var(--border);
+            padding: 8px 10px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+        }
+        .hidden { display: none; }
+        .empty-state { text-align: center; padding: 36px 16px; color: var(--muted); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="top-bar">
+        <div>
+            <div class="brand">
+                <span class="brand-logo">is pro</span>
+                <h1>المحلل الذكي</h1>
+            </div>
+            <div class="update-time" id="last-updated">جاري الاتصال...</div>
+        </div>
+        <div class="accuracy-pill" id="accuracy-badge">دقة الفريق: --</div>
+    </div>
+
+    <div class="tabs">
+        <button class="tab-btn active" id="tab-coupons" onclick="switchTab('coupons')">🎟️ الكوبونات الجاهزة</button>
+        <button class="tab-btn" id="tab-matches" onclick="switchTab('matches')">⚽ المباريات المرشحة</button>
+    </div>
+
+    <div id="section-coupons">
+        <div id="coupons-container" class="empty-state">جاري تحميل الكوبونات...</div>
+    </div>
+
+    <div id="section-matches" class="hidden">
+        <div class="filters">
+            <input type="text" id="search-input" placeholder="ابحث عن فريق..." oninput="applyFilters()">
+            <select id="league-filter" onchange="applyFilters()">
+                <option value="all">كل الدوريات</option>
+            </select>
+            <select id="prob-filter" onchange="applyFilters()">
+                <option value="0">كل النسب</option>
+                <option value="75">أعلى من 75%</option>
+                <option value="80">أعلى من 80%</option>
+            </select>
+        </div>
+        <div id="matches-container"></div>
+    </div>
+</div>
+
+<script>
+    if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('sw.js');
+    }
+
+    let appData = { coupons: [], matches: [], stats: {} };
+
+    function formatLocalTime(utcString) {
+        try {
+            const d = new Date(utcString);
+            if (isNaN(d)) return utcString;
+            return d.toLocaleString('ar-DZ', {
+                weekday: 'short', month: 'short', day: 'numeric',
+                hour: '2-digit', minute: '2-digit'
+            });
+        } catch {
+            return utcString;
+        }
+    }
+
+    async function init() {
+        try {
+            const res = await fetch('data.json?t=' + Date.now());
+            if (!res.ok) throw new Error();
+            appData = await res.json();
+
+            document.getElementById('last-updated').textContent = `تحديث تلقائي: ${appData.last_updated}`;
+            
+            const stats = appData.stats || { total_checked: 0, hits: 0 };
+            if (stats.total_checked > 0) {
+                const rate = Math.round((stats.hits / stats.total_checked) * 100);
+                document.getElementById('accuracy-badge').textContent = `دقة الفريق: ${rate}% (${stats.hits}/${stats.total_checked})`;
+            } else {
+                document.getElementById('accuracy-badge').textContent = `سجل الدقة: نشط`;
+            }
+
+            populateLeagues();
+            renderCoupons();
+            applyFilters();
+        } catch {
+            document.getElementById('coupons-container').textContent = 'في انتظار أول تشغيل تلقائي لتوليد تحليلات is pro...';
+        }
+    }
+
+    function switchTab(tab) {
+        document.getElementById('tab-coupons').classList.toggle('active', tab === 'coupons');
+        document.getElementById('tab-matches').classList.toggle('active', tab === 'matches');
+        document.getElementById('section-coupons').classList.toggle('hidden', tab !== 'coupons');
+        document.getElementById('section-matches').classList.toggle('hidden', tab !== 'matches');
+    }
+
+    function renderCoupons() {
+        const container = document.getElementById('coupons-container');
+        const coupons = appData.coupons || [];
+        if (!coupons.length) {
+            container.innerHTML = '<div class="empty-state">لا توجد كوبونات متاحة حالياً.</div>';
+            return;
+        }
+        container.className = '';
+        container.innerHTML = '';
+
+        coupons.forEach((c, idx) => {
+            const selectionsHtml = (c.selections || []).map(s => `
+                <div class="selection-item">
+                    <div>
+                        <div class="sel-match">${s.match}</div>
+                        <div class="sel-meta">${s.league} • ${formatLocalTime(s.time)}</div>
+                    </div>
+                    <div class="sel-market">${s.market}</div>
+                </div>
+            `).join('');
+
+            const card = document.createElement('div');
+            card.className = `coupon-card ${c.type === 'gold' ? 'gold' : ''}`;
+            card.innerHTML = `
+                <div class="coupon-header">
+                    <div class="coupon-title">${c.title}</div>
+                    <div class="coupon-rate">النجاح المقدر: ${c.estimated_win_rate}</div>
+                </div>
+                ${selectionsHtml}
+                <div class="coupon-footer">
+                    <span>💡 <strong>Cash Out:</strong> ${c.cashout_tip}</span>
+                    <button class="copy-btn" onclick="copyCoupon(${idx}, this)">نسخ الكوبون</button>
+                </div>
+            `;
+            container.appendChild(card);
+        });
+    }
+
+    function copyCoupon(index, btn) {
+        const c = appData.coupons[index];
+        const text = `is pro | ${c.title} (${c.estimated_win_rate})\n` +
+            c.selections.map(s => `- ${s.match}: ${s.market}`).join('\n');
+        navigator.clipboard.writeText(text);
+        const old = btn.textContent;
+        btn.textContent = 'تم النسخ ✓';
+        setTimeout(() => btn.textContent = old, 1500);
+    }
+
+    function populateLeagues() {
+        const leagues = [...new Set((appData.matches || []).map(m => m.league))];
+        const select = document.getElementById('league-filter');
+        leagues.forEach(l => {
+            const opt = document.createElement('option');
+            opt.value = l;
+            opt.textContent = l;
+            select.appendChild(opt);
+        });
+    }
+
+    function applyFilters() {
+        const search = document.getElementById('search-input').value.trim().toLowerCase();
+        const league = document.getElementById('league-filter').value;
+        const minProb = parseInt(document.getElementById('prob-filter').value) || 0;
+
+        const filtered = (appData.matches || []).filter(m => {
+            const matchText = (m.match || '').toLowerCase();
+            const prob = m.win_probability || 0;
+            return matchText.includes(search) &&
+                   (league === 'all' || m.league === league) &&
+                   prob >= minProb;
+        });
+
+        renderMatches(filtered);
+    }
+
+    function renderMatches(matches) {
+        const container = document.getElementById('matches-container');
+        if (!matches.length) {
+            container.innerHTML = '<div class="empty-state">لا توجد مباريات تطابق الفلترة.</div>';
+            return;
+        }
+        container.innerHTML = '';
+
+        matches.forEach(m => {
+            const d = m.debate || {};
+            const card = document.createElement('div');
+            card.className = 'match-card';
+            card.innerHTML = `
+                <div class="match-top">
+                    <span>🏆 ${m.league}</span>
+                    <span>🕒 ${formatLocalTime(m.utc_date)}</span>
+                </div>
+                <div class="match-name">${m.match}</div>
+                <div class="bets-row">
+                    <span class="badge badge-primary">الأساسي: ${m.primary_bet}</span>
+                    <span class="badge badge-safe">الآمن: ${m.safe_bet}</span>
+                    <span class="badge badge-prob">الترجيح: ~${m.win_probability}%</span>
+                </div>
+                <details>
+                    <summary>نقاش فريق is pro (لماذا هذا الاختيار؟)</summary>
+                    <div class="debate-grid">
+                        <div class="debate-item"><strong>📊 الإحصائي:</strong> ${d.statistician || ''}</div>
+                        <div class="debate-item"><strong>⚠️ كاشف المفاجآت:</strong> ${d.skeptic || ''}</div>
+                        <div class="debate-item"><strong>⚖️ خبير المخاطرة:</strong> ${d.strategist || ''}</div>
+                    </div>
+                </details>
+            `;
+            container.appendChild(card);
+        });
+    }
+
+    init();
+</script>
+
+</body>
+</html>
