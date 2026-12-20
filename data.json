@@ -1,48 +1,36 @@
 {
-  "last_updated": "2026-12-19 06:38 UTC",
+  "last_updated": "2026-12-20 06:40 UTC",
   "stats": {
-    "total_checked": 2,
-    "hits": 1
+    "total_checked": 4,
+    "hits": 3
   },
   "coupons": [
     {
       "title": "الكوبون الذهبي - الأعلى أماناً",
       "type": "gold",
       "estimated_win_rate": "~82%",
-      "cashout_tip": "يمكن تفعيل السحب المبكر إذا تقدم الفريق بفارق هدفين في الشوط الثاني لضمان الربح.",
+      "cashout_tip": "يُفضل الانتظار حتى تسجيل الهدف الثاني لضمان العائد أو السحب في حال تغير مجريات اللعب عكس المتوقع.",
       "selections": [
-        {
-          "match": "Sevilla FC × Real Racing Club de Santander",
-          "league": "Primera Division",
-          "time": "2026-12-19 13:00 UTC",
-          "market": "فوز المضيف (1)"
-        },
         {
           "match": "Rayo Vallecano de Madrid × Málaga CF",
           "league": "Primera Division",
           "time": "2026-12-20 13:00 UTC",
           "market": "فوز المضيف (1)"
+        },
+        {
+          "match": "Brighton & Hove Albion FC × Ipswich Town FC",
+          "league": "Premier League",
+          "time": "2026-12-20 14:00 UTC",
+          "market": "فرصة مزدوجة (1X)"
         }
       ]
     },
     {
-      "title": "الكوبون المتوازن - تجميعة قوية",
+      "title": "الكوبون المتوازن - عوائد ممتازة",
       "type": "balanced",
       "estimated_win_rate": "~76%",
-      "cashout_tip": "اسحب أرباحك مبكراً في حال نجاح الرهانات الأربعة الأولى وبقاء المباراة الأخيرة.",
+      "cashout_tip": "يمكن تفعيل السحب المبكر إذا تقدم الفريق الضيف بشكل مفاجئ لتقليل الخسائر أو تأمين الأرباح.",
       "selections": [
-        {
-          "match": "Sevilla FC × Real Racing Club de Santander",
-          "league": "Primera Division",
-          "time": "2026-12-19 13:00 UTC",
-          "market": "فوز المضيف (1)"
-        },
-        {
-          "match": "Bayer 04 Leverkusen × Eintracht Frankfurt",
-          "league": "Bundesliga",
-          "time": "2026-12-19 14:30 UTC",
-          "market": "فرصة مزدوجة (1X)"
-        },
         {
           "match": "Rayo Vallecano de Madrid × Málaga CF",
           "league": "Primera Division",
@@ -54,31 +42,37 @@
           "league": "Premier League",
           "time": "2026-12-20 14:00 UTC",
           "market": "فوز المضيف (1)"
+        },
+        {
+          "match": "SC Freiburg × VfB Stuttgart",
+          "league": "Bundesliga",
+          "time": "2026-12-20 14:30 UTC",
+          "market": "أكثر من 1.5 هدف"
         }
       ]
     },
     {
-      "title": "كوبون الأهداف - تخطي الخطوط",
+      "title": "كوبون الأهداف - إثارة ومعدلات تهديف عالية",
       "type": "goals",
       "estimated_win_rate": "~79%",
-      "cashout_tip": "لا تفعل السحب المبكر إلا بعد تسجيل الهدف الثالث في إحدى المباريات.",
+      "cashout_tip": "الكوبون يعتمد على الأهداف، لذا يُفضل متابعة اللقاء والمراهنة المباشرة إذا تأخر الهدف الأول حتى الدقيقة 30.",
       "selections": [
         {
-          "match": "Bayer 04 Leverkusen × Eintracht Frankfurt",
+          "match": "SC Freiburg × VfB Stuttgart",
           "league": "Bundesliga",
-          "time": "2026-12-19 14:30 UTC",
+          "time": "2026-12-20 14:30 UTC",
           "market": "أكثر من 2.5 هدف"
         },
         {
-          "match": "Sevilla FC × Real Racing Club de Santander",
-          "league": "Primera Division",
-          "time": "2026-12-19 13:00 UTC",
-          "market": "أكثر من 1.5 هدف"
-        },
-        {
           "match": "Brighton & Hove Albion FC × Ipswich Town FC",
           "league": "Premier League",
           "time": "2026-12-20 14:00 UTC",
+          "market": "أكثر من 1.5 هدف"
+        },
+        {
+          "match": "Rayo Vallecano de Madrid × Málaga CF",
+          "league": "Primera Division",
+          "time": "2026-12-20 13:00 UTC",
           "market": "أكثر من 1.5 هدف"
         }
       ]
@@ -89,60 +83,45 @@
       "id": 564795,
       "league": "الدوري الإسباني",
       "utc_date": "2026-12-20 13:00 UTC",
-      "match": "Rayo Vallecano de Madrid × Málaga CF",
-      "primary_bet": "فوز المضيف - 1",
-      "safe_bet": "فرصة مزدوجة 1X أو أكثر من 1.5 هدف",
+      "match": "رايو فاليكانو × مالقا",
+      "primary_bet": "فوز المضيف - رايو فاليكانو",
+      "safe_bet": "فرصة مزدوجة 1X",
       "market_code": "1",
       "win_probability": 85,
       "debate": {
-        "statistician": "ملقا في المركز الأخير بـ 5 نقاط فقط ودون أي فوز خارج ملعبه ودفاعه استقبل 40 هدفاً.",
-        "skeptic": "رايو فايكانو غير مستقر، لكن ملقا يقدم أسوأ موسم تاريخي له.",
-        "strategist": "مباراة مثالية للرهان على فوز المضيف بفارق واضح أو لتكون أساس الكوبون الذهبي."
-      }
-    },
-    {
-      "id": 564797,
-      "league": "الدوري الإسباني",
-      "utc_date": "2026-12-19 13:00 UTC",
-      "match": "Sevilla FC × Real Racing Club de Santander",
-      "primary_bet": "فوز المضيف - 1",
-      "safe_bet": "فرصة مزدوجة 1X أو أكثر من 1.5 هدف",
-      "market_code": "1",
-      "win_probability": 83,
-      "debate": {
-        "statistician": "إشبيلية في المركز 5 بـ 26 نقطة، بينما ريسينغ سانتاندير يعاني دفاعياً خارج ملعبه واستقبل 36 هدفاً.",
-        "skeptic": "فارق الأهداف الهائل دفاعياً لصالح الضيوف بالسلب قد يسبب بعض المفاجآت إذا سجلوا مبكراً.",
-        "strategist": "نرشح فوز إشبيلية لصعوبة موقف سانتاندير وسوء دفاعه."
+        "statistician": "مالقا في المركز الأخير بـ 5 نقاط فقط ودفاع كارثي استقبل 40 هدفا، بينما رايو فاليكانو يلعب على أرضه ويمتلك 18 نقطة.",
+        "skeptic": "رايو فاليكانو يمتلك دفاعاً ضعيفاً أيضاً (استقبل 30 هدفا)، مما قد يترك الباب مفتوحاً لمفاجأة محتملة.",
+        "strategist": "الفارق كبير جداً في النقاط والأداء خارج الأرض لمالقا. الترشيح لفوز رايو هو الأقوى."
       }
     },
     {
       "id": 560693,
       "league": "الدوري الإنجليزي الممتاز",
       "utc_date": "2026-12-20 14:00 UTC",
-      "match": "Brighton & Hove Albion FC × Ipswich Town FC",
-      "primary_bet": "فوز المضيف - 1",
-      "safe_bet": "فرصة مزدوجة 1X أو أكثر من 1.5 هدف",
+      "match": "برايتون × إبسويتش تاون",
+      "primary_bet": "فوز المضيف - برايتون",
+      "safe_bet": "أكثر من 1.5 هدف",
       "market_code": "1",
       "win_probability": 80,
       "debate": {
-        "statistician": "برايتون في المركز الثالث بـ 27 نقطة بينما إيبسويتش تاون في المركز 18 ويعاني خارج ملعبه.",
-        "skeptic": "إيبسويتش قد يدافع بكل خطوطه لتحقيق نقطة تعادل صعبة.",
-        "strategist": "الفوارق الفنية واضحة، لذا نختار فوز برايتون أو أكثر من 1.5 هدف."
+        "statistician": "برايتون في المركز الرابع برصيد 27 نقطة ودفاع صلب (11 هدفا في مرماه فقط)، مقابل إبسويتش صاحب المركز 18 بـ 31 هدفاً في مرماه.",
+        "skeptic": "برايتون قد يواجه تراجعاً بدنياً، وإبسويتش يحاول الهروب من مناطق الهبوط.",
+        "strategist": "اللعب على أرض برايتون يمنحهم افضلية واضحة، والرهان على الفوز أو أكثر من 1.5 هدف خيار آمن جداً."
       }
     },
     {
-      "id": 565896,
+      "id": 565897,
       "league": "الدوري الألماني",
-      "utc_date": "2026-12-19 14:30 UTC",
-      "match": "Bayer 04 Leverkusen × Eintracht Frankfurt",
+      "utc_date": "2026-12-20 14:30 UTC",
+      "match": "فرايبورغ × شتوتغارت",
       "primary_bet": "أكثر من 2.5 هدف",
-      "safe_bet": "فرصة مزدوجة 1X",
+      "safe_bet": "أكثر من 1.5 هدف",
       "market_code": "OVER_2.5",
       "win_probability": 78,
       "debate": {
-        "statistician": "باير ليفركوزن سجل 32 هدفاً في 13 مباراة، وآينتراخت فرانكفورت يملك هجوماً قوياً ودفاعاً مهتزاً.",
-        "skeptic": "المباراة قد تكون حذرة نظراً لتقارب المركز نسبياً في المربع الذهبي.",
-        "strategist": "سوق الأهداف (أكثر من 2.5) هو الخيار الأسلم نظراً لقوة الهجومين."
+        "statistician": "فرايبورغ سجل 28 هدفاً في 13 مباراة فقط بمعدل تهديفي ممتاز يضعهم في المركز الرابع، بينما شتوتغارت يعاني خارج ملعبه.",
+        "skeptic": "عدد المباريات الملعوبة لشتوتغارت أقل (6 مباريات)، مما يترك غموضاً في مستواهم الفعلي.",
+        "strategist": "الأرقام الهجومية لفرايبورغ واضحة للعين، لذا الرهان على الأهداف هو السوق الأكثر أماناً وربحية."
       }
     }
   ]
