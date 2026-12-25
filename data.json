@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21 07:06 UTC",
+  "last_updated": "2026-12-25 06:54 UTC",
   "stats": {
     "total_checked": 7,
     "hits": 6
@@ -9,71 +9,83 @@
       "title": "الكوبون الذهبي - الأعلى أماناً",
       "type": "gold",
       "estimated_win_rate": "~82%",
-      "cashout_tip": "يُفضل السحب المبكر إذا تقدم الفريق الضيف بفارق هدفين في الدقائق الأخيرة.",
+      "cashout_tip": "يُفضل ترك الكوبون ليكمل نهايته نظراً لاختيار الفوارق المرتفعة، أو السحب بنسبة أمان 80% في حال تقدم الضيوف بفارق هدف في الدقائق الأخيرة.",
       "selections": [
         {
-          "match": "فولهام × برايتون",
+          "match": "Fulham FC × Brighton & Hove Albion FC",
           "league": "Premier League",
           "time": "2026-12-26 15:00 UTC",
-          "market": "فرصة مزدوجة X2 أو أكثر من 1.5 هدف"
+          "market": "فرصة مزدوجة (X2)"
         },
         {
-          "match": "إيبسويتش تاون × برينتفورد",
+          "match": "Ipswich Town FC × Brentford FC",
           "league": "Premier League",
           "time": "2026-12-26 15:00 UTC",
-          "market": "فرصة مزدوجة X2"
+          "market": "فرصة مزدوجة (X2)"
         }
       ]
     },
     {
-      "title": "الكوبون المتوازن",
+      "title": "الكوبون المتوازن - عوائد ممتازة",
       "type": "balanced",
-      "estimated_win_rate": "~76%",
-      "cashout_tip": "يمكن تفعيل الكاش آوت بعد ضمان تقدم الفرق المرشحة بفارق هدف نظيف.",
+      "estimated_win_rate": "~75%",
+      "cashout_tip": "قم بتفعيل السحب المبكر إذا تحقق الفارق المطلوب في أول 3 مباريات لضمان الأرباح.",
       "selections": [
         {
-          "match": "فولهام × برايتون",
+          "match": "Fulham FC × Brighton & Hove Albion FC",
           "league": "Premier League",
           "time": "2026-12-26 15:00 UTC",
-          "market": "2"
+          "market": "فرصة مزدوجة (X2)"
         },
         {
-          "match": "إيبسويتش تاون × برينتفورد",
+          "match": "Ipswich Town FC × Brentford FC",
           "league": "Premier League",
           "time": "2026-12-26 15:00 UTC",
-          "market": "2"
+          "market": "فرصة مزدوجة (X2)"
         },
         {
-          "match": "كريستال بالاس × أرسنال",
+          "match": "Coventry City FC × Chelsea FC",
+          "league": "Premier League",
+          "time": "2026-12-27 14:00 UTC",
+          "market": "فوز الضيف (2)"
+        },
+        {
+          "match": "Crystal Palace FC × Arsenal FC",
           "league": "Premier League",
           "time": "2026-12-27 19:00 UTC",
-          "market": "X2"
+          "market": "فرصة مزدوجة (X2)"
         }
       ]
     },
     {
-      "title": "كوبون الأهداف",
+      "title": "كوبون الأهداف - قذائف الشباك",
       "type": "goals",
-      "estimated_win_rate": "~79%",
-      "cashout_tip": "الهدف المبكر يمنحك فرصة السحب الآمن بنسبة أرباح جيدة.",
+      "estimated_win_rate": "~78%",
+      "cashout_tip": "الكوبون يعتمد على غزارة الأهداف؛ إذا تم تسجيل هدفين في الشوط الأول لكل مباراة، يمكنك ترك الرهان حتى النهاية باطمئنان.",
       "selections": [
         {
-          "match": "فولهام × برايتون",
+          "match": "Fulham FC × Brighton & Hove Albion FC",
           "league": "Premier League",
           "time": "2026-12-26 15:00 UTC",
-          "market": "OVER_1.5"
+          "market": "أكثر من 1.5 هدف (OVER_1.5)"
         },
         {
-          "match": "إيبسويتش تاون × برينتفورد",
+          "match": "Ipswich Town FC × Brentford FC",
           "league": "Premier League",
           "time": "2026-12-26 15:00 UTC",
-          "market": "OVER_1.5"
+          "market": "أكثر من 1.5 هدف (OVER_1.5)"
         },
         {
-          "match": "كريستال بالاس × أرسنال",
+          "match": "Coventry City FC × Chelsea FC",
+          "league": "Premier League",
+          "time": "2026-12-27 14:00 UTC",
+          "market": "أكثر من 1.5 هدف (OVER_1.5)"
+        },
+        {
+          "match": "Crystal Palace FC & Arsenal FC",
           "league": "Premier League",
           "time": "2026-12-27 19:00 UTC",
-          "market": "OVER_1.5"
+          "market": "أكثر من 1.5 هدف (OVER_1.5)"
         }
       ]
     }
@@ -83,45 +95,60 @@
       "id": 560708,
       "league": "الدوري الإنجليزي الممتاز",
       "utc_date": "2026-12-26 15:00 UTC",
-      "match": "فولهام × برايتون",
-      "primary_bet": "فوز الضيف (2)",
-      "safe_bet": "فرصة مزدوجة X2",
-      "market_code": "2",
+      "match": "Fulham FC × Brighton & Hove Albion FC",
+      "primary_bet": "فرصة مزدوجة (X2)",
+      "safe_bet": "أكثر من 1.5 هدف",
+      "market_code": "X2",
       "win_probability": 80,
       "debate": {
-        "statistician": "برايتون في المركز الثالث برصيد 30 نقطة من 16 مباراة بينما فولهام يعاني في المركز 17 برصيد 13 نقطة.",
-        "skeptic": "مباريات البوكسينغ داي تحمل دائماً مفاجآت، وفولهام يلعب على أرضه.",
-        "strategist": "السوق يعكس تفوقاً واضحاً لبرايتون، والرهان على فوز الضيف أو فرصة مزدوجة هو الأنسب."
+        "statistician": "برايتون في المركز الثالث بـ 30 نقطة و32 هدفاً، بينما فولهام يعاني في المركز 17 بـ 13 نقطة فقط.",
+        "skeptic": "فولهام يلعب على أرضه ويجيد التعادلات (7 تعادلات)، مما يجعل الفوز الصريح للضيوف محفوفاً ببعض المخاطر.",
+        "strategist": "السوق الأضمن هو الفرصة المزدوجة للضيوف (X2) لضمان تغطية احتمال التعادل."
       }
     },
     {
       "id": 560711,
       "league": "الدوري الإنجليزي الممتاز",
       "utc_date": "2026-12-26 15:00 UTC",
-      "match": "إيبسويتش تاون × برينتفورد",
-      "primary_bet": "فوز الضيف (2)",
-      "safe_bet": "فرصة مزدوجة X2",
-      "market_code": "2",
-      "win_probability": 78,
+      "match": "Ipswich Town FC × Brentford FC",
+      "primary_bet": "فرصة مزدوجة (X2)",
+      "safe_bet": "أكثر من 1.5 هدف",
+      "market_code": "X2",
+      "win_probability": 79,
       "debate": {
-        "statistician": "إيبسويتش يعاني في المركز 19 بـ 10 هزائم، بينما برينتفورد في المركز السادس بـ 25 نقطة.",
-        "skeptic": "إيبسويتش يقاتل لتفادي الهبوط وقد يخطف تعادلاً صعباً.",
-        "strategist": "فارق الجودة واضح لصالح برينتفورد، يفضل استخدام فرصة مزدوجة لتقليل المخاطر."
+        "statistician": "برينتفورد في المركز السادس بـ 25 نقطة وهجوم قوي بـ 29 هدفاً، مقابل إبسويتش صاحب المركز قبل الأخير بـ 10 هزائم ودفاع مهتز بـ 35 هدفاً في مرماه.",
+        "skeptic": "إبسويتش سيبذل أقصى جهد تفاديًا للهبوط على ملعبه.",
+        "strategist": "الرهان على برينتفورد بعدم الخسارة (X2) يمثل قيمة استثمارية عالية جداً."
       }
     },
     {
       "id": 560704,
       "league": "الدوري الإنجليزي الممتاز",
       "utc_date": "2026-12-27 19:00 UTC",
-      "match": "كريستال بالاس × أرسنال",
+      "match": "Crystal Palace FC × Arsenal FC",
       "primary_bet": "فرصة مزدوجة (X2)",
       "safe_bet": "أكثر من 1.5 هدف",
       "market_code": "X2",
-      "win_probability": 75,
+      "win_probability": 77,
       "debate": {
-        "statistician": "كريستال بالاس في المركز 18 بـ 10 هزائم وأضعف دفاع تقريباً، بينما أرسنال يسعى للمراكز المتقدمة.",
-        "skeptic": "ديربي لندن قد يكون مغلقاً وتكتيكياً.",
-        "strategist": "أرسنال يمتلك أفضلية واضحة على الورق، والفرصة المزدوجة هي الخيار الأكثر أماناً."
+        "statistician": "كريستال بالاس يعاني في المركز الثامن عشر بـ 10 هزائم وأضعف دفاع بـ 38 هدفاً مُستقبلاً.",
+        "skeptic": "ديربي لندني قد يحمل طابعاً ندياً بغض النظر عن المراكز.",
+        "strategist": "أرسنال المرشح الأبرز، ووضع فرصة مزدوجة (X2) يضمن معدل أمان ممتاز في الكوبونات."
+      }
+    },
+    {
+      "id": 560706,
+      "league": "الدوري الإنجليزي الممتاز",
+      "utc_date": "2026-12-27 14:00 UTC",
+      "match": "Coventry City FC × Chelsea FC",
+      "primary_bet": "فوز الضيف (2)",
+      "safe_bet": "فرصة مزدوجة X2",
+      "market_code": "2",
+      "win_probability": 76,
+      "debate": {
+        "statistician": "تشيلسي يمتلك 23 نقطة و30 هدفاً في المركز العاشر، بينما كوفنتري خسر 10 مباريات واستقبل 34 هدفاً.",
+        "skeptic": "مفاجآت المباريات الخارجية لتشيلسي قد تحدث، لذا الحذر مطلوب.",
+        "strategist": "فارق الجودة الهجومية يرجح كفة البلوز لحصد النقاط الثلاث."
       }
     }
   ]
