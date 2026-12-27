@@ -1,78 +1,78 @@
 {
-  "last_updated": "2026-12-26 06:41 UTC",
+  "last_updated": "2026-12-27 06:42 UTC",
   "stats": {
-    "total_checked": 7,
-    "hits": 6
+    "total_checked": 9,
+    "hits": 7
   },
   "coupons": [
     {
-      "title": "الكوبون الذهبي - الأعلى أماناً",
+      "title": "الكوبون الذهبي - الأكثر أماناً",
       "type": "gold",
-      "estimated_win_rate": "~82%",
-      "cashout_tip": "يُفضل تفعيل السحب المبكر إذا تقدم الفريق الضيف بفارق هدفين ولم يتبق سوى ربع ساعة على نهاية اللقاء.",
+      "estimated_win_rate": "~85%",
+      "cashout_tip": "يمكن سحب الأرباح بعد ضمان تقدم الفريق صاحب الفارق الواضح في الشوط الثاني.",
       "selections": [
         {
-          "match": "Fulham FC × Brighton & Hove Albion FC",
-          "league": "Premier League",
-          "time": "2026-12-26 15:00 UTC",
-          "market": "فرصة مزدوجة (X2)"
+          "match": "ACF Fiorentina × SS Lazio",
+          "league": "Serie A",
+          "time": "2027-01-02 14:00 UTC",
+          "market": "فوز الضيف (2) أو فرصة مزدوجة (X2)"
         },
         {
-          "match": "Ipswich Town FC × Brentford FC",
-          "league": "Premier League",
-          "time": "2026-12-26 15:00 UTC",
+          "match": "AC Monza × AC Milan",
+          "league": "Serie A",
+          "time": "2027-01-02 19:45 UTC",
           "market": "فرصة مزدوجة (X2)"
         }
       ]
     },
     {
-      "title": "الكوبون المتوازن - عائداً وأماناً",
+      "title": "الكوبون المتوازن - عوائد قوية",
       "type": "balanced",
       "estimated_win_rate": "~76%",
-      "cashout_tip": "قم بسحب الأرباح إذا ضمن الفريق المتصدر فارق مريح في الشوط الثاني لتفادي أي مفاجآت متأخرة.",
+      "cashout_tip": "يفضل الابقاء على الرهان حتى الدقيقة 70 في حال كانت النتائج مستقرة.",
       "selections": [
         {
-          "match": "Fulham FC × Brighton & Hove Albion FC",
-          "league": "Premier League",
-          "time": "2026-12-26 15:00 UTC",
-          "market": "فرصة مزدوجة (X2)"
-        },
-        {
-          "match": "Ipswich Town FC × Brentford FC",
-          "league": "Premier League",
-          "time": "2026-12-26 15:00 UTC",
+          "match": "ACF Fiorentina × SS Lazio",
+          "league": "Serie A",
+          "time": "2027-01-02 14:00 UTC",
           "market": "فوز الضيف (2)"
         },
         {
-          "match": "Leeds United FC × Everton FC",
+          "match": "Brighton & Hove Albion FC × Manchester United FC",
           "league": "Premier League",
-          "time": "2027-01-01 20:00 UTC",
+          "time": "2027-01-02 12:30 UTC",
           "market": "فرصة مزدوجة (1X)"
+        },
+        {
+          "match": "Torino FC × Venezia FC",
+          "league": "Serie A",
+          "time": "2027-01-02 14:00 UTC",
+          "market": "فوز المضيف (1)"
         }
       ]
     },
     {
-      "title": "كوبون الأهداف - إثارة وغزارة تهديفية",
+      "title": "كوبون الأهداف - تجاوز الخطوط",
       "type": "goals",
-      "estimated_win_rate": "~79%",
-      "cashout_tip": "إذا تم تسجيل هدفين في الشوط الأول، يمكنك ترك الرهان للنهاية نظراً لارتفاع نسبة الأهداف المعتادة.",
+      "estimated_win_rate": "~80%",
+      "cashout_tip": "يتم تفعيل السحب المبكر إذا تم تسجيل هدفين في الشوط الأول لتفادي تقلبات نهاية اللقاء.",
       "selections": [
         {
-          "match": "Ipswich Town FC × Brentford FC",
-          "league": "Premier League",
-          "time": "2026-12-26 15:00 UTC",
+          "match": "ACF Fiorentina × SS Lazio",
+          "league": "Serie A",
+          "time": "2027-01-02 14:00 UTC",
           "market": "أكثر من 1.5 هدف"
         },
         {
-          "match": "Fulham FC × Brighton & Hove Albion FC",
-          "league": "Premier League",
-          "time": "2026-12-26 15:00 UTC",
+          "match": "AC Monza × AC Milan",
+          "league": "Serie A",
+          "time": "2027-01-02 19:45 UTC",
           "market": "أكثر من 1.5 هدف"
         },
         {
-          "match": "Leeds United FC × Everton FC",
+          "match": "Brighton & Hove Albion FC × Manchester United FC",
           "league": "Premier League",
-          "time": "2027-01-01 20:00 UTC",
+          "time": "2027-01-02 12:30 UTC",
           "market": "أكثر من 1.5 هدف"
         }
       ]
@@ -80,48 +80,63 @@
   ],
   "matches": [
     {
-      "id": 560708,
-      "league": "الدوري الإنجليزي الممتاز",
-      "utc_date": "2026-12-26 15:00 UTC",
-      "match": "Fulham FC × Brighton & Hove Albion FC",
-      "primary_bet": "فرصة مزدوجة - الضيف أو التعادل",
+      "id": 558478,
+      "league": "الدوري الإيطالي",
+      "utc_date": "2027-01-02 14:00 UTC",
+      "match": "ACF Fiorentina × SS Lazio",
+      "primary_bet": "فوز الضيف - 2",
+      "safe_bet": "فرصة مزدوجة X2",
+      "market_code": "2",
+      "win_probability": 88,
+      "debate": {
+        "statistician": "لاتسيو في صدارة الترتيب بـ 42 نقطة دون أي هزيمة في 16 مباراة وسجل 40 هدفاً، بينما فيورنتينا في المركز 17 بـ 10 هزائم.",
+        "skeptic": "المباراة تقام خارج أرض لاتسيو، ورغم ذلك فإن الفوارق النقطية والفنية هائلة للغاية لصالح الضيوف.",
+        "strategist": "أقوى ترشيح في الجولة، يُنصح بالاعتماد على فوز لاتسيو المباشر أو الرهان على أكثر من 1.5 هدف."
+      }
+    },
+    {
+      "id": 558475,
+      "league": "الدوري الإيطالي",
+      "utc_date": "2027-01-02 19:45 UTC",
+      "match": "AC Monza × AC Milan",
+      "primary_bet": "فرصة مزدوجة X2",
       "safe_bet": "أكثر من 1.5 هدف",
       "market_code": "X2",
-      "win_probability": 81,
+      "win_probability": 82,
       "debate": {
-        "statistician": "برايتون يحتل المركز الثالث بـ 30 نقطة و9 انتصارات، بينما فولهام يعاني في المركز 17 بـ 13 نقطة فقط.",
-        "skeptic": "فولهام يلعب على أرضه ويحاول الهروب من مناطق الهبوط، مما يجعله خصماً عنيداً في بعض الأوقات.",
-        "strategist": "السوق الأنسب هو الفرصة المزدوجة لصالح برايتون (X2) لضمان نسبة نجاح عالية مع مردود معقول."
+        "statistician": "ميلان في المركز الثالث بـ 35 نقطة وخسر مباراة واحدة فقط من 16، بينما مونزا يعاني بـ 9 هزائم.",
+        "skeptic": "مونزا يلعب على أرضه وقد يحاول الخروج بنقطة تعادل أمام الكبار.",
+        "strategist": "السوق الأنسب هو X2 لميلان لضمان تخطي أي مفاجأة تعادل محتملة."
       }
     },
     {
-      "id": 560724,
+      "id": 560730,
       "league": "الدوري الإنجليزي الممتاز",
-      "utc_date": "2027-01-01 20:00 UTC",
-      "match": "Leeds United FC × Everton FC",
-      "primary_bet": "فرصة مزدوجة - المضيف أو التعادل",
+      "utc_date": "2027-01-02 12:30 UTC",
+      "match": "Brighton & Hove Albion FC × Manchester United FC",
+      "primary_bet": "فرصة مزدوجة 1X",
       "safe_bet": "أكثر من 1.5 هدف",
       "market_code": "1X",
-      "win_probability": 79,
+      "win_probability": 80,
       "debate": {
-        "statistician": "ليدز يونايتد يقدم موسماً رائعاً في المركز الخامس بـ 27 نقطة، بينما إيفرتون يعاني في المركز 14 بـ 18 نقطة.",
-        "skeptic": "إيفرتون لديه خبرة في الخروج بنتيجة التعادل خارج الديار.",
-        "strategist": "الاعتماد على ليدز يونايتد بعدم الخسارة (1X) يعطيك أماناً كبيراً نظراً لقوة الفريق على ملعبه."
+        "statistician": "برايتون في المركز الثالث بـ 33 نقطة و10 انتصارات، بينما مانشستر يونايتد يمر بفترة سيئة في المركز العشرين.",
+        "skeptic": "اسم مانشستر يونايتد قد يخيف بعض المراهنين، لكن الأرقام الحالية تثبت تفوق برايتون الساحق.",
+        "strategist": "الرهان على فرصة مزدوجة (1X) لبرايتون يعتبر خياراً آمناً للغاية ومضمون نسبياً."
       }
     },
     {
-      "id": 560711,
-      "league": "الدوري الإنجليزي الممتاز",
-      "utc_date": "2026-12-26 15:00 UTC",
-      "match": "Ipswich Town FC × Brentford FC",
-      "primary_bet": "فوز الضيف",
-      "safe_bet": "أكثر من 1.5 هدف",
-      "market_code": "2",
-      "win_probability": 77,
+      "id": 558474,
+      "league": "الدوري الإيطالي",
+      "utc_date": "2027-01-02 14:00 UTC",
+      "match": "Torino FC × Venezia FC",
+      "primary_bet": "فوز المضيف - 1",
+      "safe_bet": "فرصة مزدوجة 1X",
+      "market_code": "1",
+      "win_probability": 75,
       "debate": {
-        "statistician": "برينتفورد في المركز السادس برصيد 25 نقطة، بينما إبسويتش تاون في المركز قبل الأخير برصيد 12 نقطة ودفاعه استقبل 35 هدفاً.",
-        "skeptic": "مباريات Boxing Day تحمل طابعاً مفاجئاً، وإبسويتش قد يلعب بحذر دفاعي شديد.",
-        "strategist": "فارق المستوى والدفاع الهش لصصحاب الأرض يرجح كفة برينتفورد بشكل واضح، أو اللجوء لسوق الأهداف."
+        "statistician": "تورينو في المركز 11 بـ 19 نقطة ويستقبل فينيسيا صاحب المركز 19 والذي تلقى 11 هزيمة.",
+        "skeptic": "مستويات تورينو متذبذبة مؤخراً وقد تنتهي المباراة بتعادل سلبي حذر.",
+        "strategist": "الاعتماد على فوز تورينو بحكم عامل الأرض وسجل فينيسيا الكارثي خارج ملعبه."
       }
     }
   ]
